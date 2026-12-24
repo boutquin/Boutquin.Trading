@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Move the Microsoft.Extensions and Entity Framework Core packages of the .NET 11 build to 11.0.1. System.Text.Json 11.0.0, which came with them, has two known high-severity vulnerabilities (GHSA-jhxf-6qff-p2jg and GHSA-mr7c-36pq-2g89).
+
 ### Changed
 
 - Adopt the complete published MarketData and Adapter 3.0.0 family. `BacktestDatasetSpec.SymbolPriceBases` declares a total-return price basis for every ticker before any fetch.
