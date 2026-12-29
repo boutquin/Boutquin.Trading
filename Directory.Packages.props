@@ -9,8 +9,8 @@
     <PackageVersion Include="Boutquin.Numerics" Version="[2.0.0]" />
 
     <!-- MarketData kernel -->
-    <PackageVersion Include="Boutquin.MarketData.Abstractions" Version="[3.0.0]" />
-    <PackageVersion Include="Boutquin.MarketData.Calendars" Version="[3.0.0]" />
+    <PackageVersion Include="Boutquin.MarketData.Abstractions" Version="[3.1.0]" />
+    <PackageVersion Include="Boutquin.MarketData.Calendars" Version="[3.1.0]" />
     <PackageVersion Include="Boutquin.MarketData.Orchestration" Version="[3.0.0]" />
     <PackageVersion Include="Boutquin.MarketData.DependencyInjection" Version="[3.0.0]" />
 
