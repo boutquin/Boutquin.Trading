@@ -15,7 +15,7 @@
     <PackageVersion Include="Boutquin.MarketData.DependencyInjection" Version="[3.0.0]" />
 
     <!-- MarketData adapters -->
-    <PackageVersion Include="Boutquin.MarketData.Adapter.Tiingo" Version="[3.0.0]" />
+    <PackageVersion Include="Boutquin.MarketData.Adapter.Tiingo" Version="[3.1.0]" />
     <PackageVersion Include="Boutquin.MarketData.Adapter.Frankfurter" Version="[3.0.0]" />
     <PackageVersion Include="Boutquin.MarketData.Adapter.Fred" Version="[3.0.0]" />
     <PackageVersion Include="Boutquin.MarketData.Adapter.FamaFrench" Version="[3.0.0]" />
