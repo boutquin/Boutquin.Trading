@@ -4,21 +4,21 @@
     "net10.0": {
       "Boutquin.MarketData.Abstractions": {
         "type": "Direct",
-        "requested": "[3.0.0, 3.0.0]",
-        "resolved": "3.0.0",
-        "contentHash": "eAkotKSpmLLycKC+i18WElkVPNMpMnWCeyxN+WjcbJVWtIc3gEIY7xuAb3mk081htVP8hFj2tobMIZUHfrsRBA==",
+        "requested": "[3.1.0, 3.1.0]",
+        "resolved": "3.1.0",
+        "contentHash": "szKhOODQ1gd1cQ9n/Tg9K1bx02N3U1BQoGL5l5Gwx8nbeOMH7pruXUvE7hiBVBIvpKBbnLf4TZnTDkJtHws0sw==",
         "dependencies": {
-          "Boutquin.Domain": "1.0.1",
-          "Boutquin.Storage.Domain": "2.0.1"
+          "Boutquin.Domain": "1.1.0",
+          "Boutquin.Storage.Domain": "2.1.0"
         }
       },
       "Boutquin.MarketData.Calendars": {
         "type": "Direct",
-        "requested": "[3.0.0, 3.0.0]",
-        "resolved": "3.0.0",
-        "contentHash": "/Dt+gdNQxdVFPBS+TVi09TzHlWrkD4S1Bve7cGdbVaGp+4gvDXGHXMnrf7ixN7HWXtXH7mB/vP4mRaIg59K9FQ==",
+        "requested": "[3.1.0, 3.1.0]",
+        "resolved": "3.1.0",
+        "contentHash": "oe+AOFj0xoM7aDq63u8UXRpqO0Hj/Ff49Sw+e4uYCm9Wkcw+n3I3atPxqZfgyKVG6ihTod50EdMfFFzXH4BYgw==",
         "dependencies": {
-          "Boutquin.MarketData.Abstractions": "3.0.0"
+          "Boutquin.MarketData.Abstractions": "3.1.0"
         }
       },
       "Boutquin.Numerics": {
@@ -145,10 +145,10 @@
       },
       "Boutquin.Storage.Domain": {
         "type": "Transitive",
-        "resolved": "2.0.1",
-        "contentHash": "1A0Dn2pU1RFia0qLyfBx8ZfX5T/HCyiswx9MxRxPU6WI18omgqdeHbZKyZ7+3gxgKa7MfxLOAJFInxtPCEXGmQ==",
+        "resolved": "2.1.0",
+        "contentHash": "ix3AtghOi6NJwmwqzbQfza0OypoGDmsihpe1hsoK0AiB5ved7YLaJ1uxObH7FNMXW7D0ldm8cUs2BiXEfmZGCg==",
         "dependencies": {
-          "Boutquin.Domain": "[1.0.1]"
+          "Boutquin.Domain": "[1.1.0]"
         }
       },
       "Boutquin.Storage.Infrastructure": {
@@ -308,7 +308,7 @@
         "type": "Project",
         "dependencies": {
           "Boutquin.Domain": "[1.0.1, 1.0.1]",
-          "Boutquin.MarketData.Abstractions": "[3.0.0, 3.0.0]",
+          "Boutquin.MarketData.Abstractions": "[3.1.0, 3.1.0]",
           "Boutquin.Numerics": "[2.0.0, 2.0.0]",
           "Microsoft.EntityFrameworkCore.Relational": "[10.0.14, 10.0.14]",
           "Microsoft.Extensions.Logging.Abstractions": "[11.0.1, 11.0.1]"
@@ -317,7 +317,7 @@
       "boutquin.trading.recipes": {
         "type": "Project",
         "dependencies": {
-          "Boutquin.MarketData.Abstractions": "[3.0.0, 3.0.0]",
+          "Boutquin.MarketData.Abstractions": "[3.1.0, 3.1.0]",
           "Boutquin.MarketData.Orchestration": "[3.0.0, 3.0.0]",
           "Boutquin.Trading.Domain": "[1.0.0, )",
           "Microsoft.Extensions.Logging.Abstractions": "[11.0.1, 11.0.1]"
@@ -326,8 +326,8 @@
       "Boutquin.Domain": {
         "type": "CentralTransitive",
         "requested": "[1.0.1, 1.0.1]",
-        "resolved": "1.0.1",
-        "contentHash": "tT7PhmUGA3ziZCFX/6TafzJANtg1gP6V/HV+Dt6M6s1+8+NKYQHbIXQgbg8mpnXJCaIr7X+yy2Pa63SCqrb2Yw=="
+        "resolved": "1.1.0",
+        "contentHash": "pEPPEFAKXV75+wob8yhIDV3uNyCUdK83qe5TbKxq+ki0h4A3gugNyC3Q6shKiyY+QfTxebtPwNfgJmyUZVUaqA=="
       },
       "Boutquin.MarketData.Orchestration": {
         "type": "CentralTransitive",
@@ -389,21 +389,21 @@
     "net11.0": {
       "Boutquin.MarketData.Abstractions": {
         "type": "Direct",
-        "requested": "[3.0.0, 3.0.0]",
-        "resolved": "3.0.0",
-        "contentHash": "eAkotKSpmLLycKC+i18WElkVPNMpMnWCeyxN+WjcbJVWtIc3gEIY7xuAb3mk081htVP8hFj2tobMIZUHfrsRBA==",
+        "requested": "[3.1.0, 3.1.0]",
+        "resolved": "3.1.0",
+        "contentHash": "szKhOODQ1gd1cQ9n/Tg9K1bx02N3U1BQoGL5l5Gwx8nbeOMH7pruXUvE7hiBVBIvpKBbnLf4TZnTDkJtHws0sw==",
         "dependencies": {
-          "Boutquin.Domain": "1.0.1",
-          "Boutquin.Storage.Domain": "2.0.1"
+          "Boutquin.Domain": "1.1.0",
+          "Boutquin.Storage.Domain": "2.1.0"
         }
       },
       "Boutquin.MarketData.Calendars": {
         "type": "Direct",
-        "requested": "[3.0.0, 3.0.0]",
-        "resolved": "3.0.0",
-        "contentHash": "/Dt+gdNQxdVFPBS+TVi09TzHlWrkD4S1Bve7cGdbVaGp+4gvDXGHXMnrf7ixN7HWXtXH7mB/vP4mRaIg59K9FQ==",
+        "requested": "[3.1.0, 3.1.0]",
+        "resolved": "3.1.0",
+        "contentHash": "oe+AOFj0xoM7aDq63u8UXRpqO0Hj/Ff49Sw+e4uYCm9Wkcw+n3I3atPxqZfgyKVG6ihTod50EdMfFFzXH4BYgw==",
         "dependencies": {
-          "Boutquin.MarketData.Abstractions": "3.0.0"
+          "Boutquin.MarketData.Abstractions": "3.1.0"
         }
       },
       "Boutquin.Numerics": {
@@ -519,10 +519,10 @@
       },
       "Boutquin.Storage.Domain": {
         "type": "Transitive",
-        "resolved": "2.0.1",
-        "contentHash": "1A0Dn2pU1RFia0qLyfBx8ZfX5T/HCyiswx9MxRxPU6WI18omgqdeHbZKyZ7+3gxgKa7MfxLOAJFInxtPCEXGmQ==",
+        "resolved": "2.1.0",
+        "contentHash": "ix3AtghOi6NJwmwqzbQfza0OypoGDmsihpe1hsoK0AiB5ved7YLaJ1uxObH7FNMXW7D0ldm8cUs2BiXEfmZGCg==",
         "dependencies": {
-          "Boutquin.Domain": "[1.0.1]"
+          "Boutquin.Domain": "[1.1.0]"
         }
       },
       "Boutquin.Storage.Infrastructure": {
@@ -637,7 +637,7 @@
         "type": "Project",
         "dependencies": {
           "Boutquin.Domain": "[1.0.1, 1.0.1]",
-          "Boutquin.MarketData.Abstractions": "[3.0.0, 3.0.0]",
+          "Boutquin.MarketData.Abstractions": "[3.1.0, 3.1.0]",
           "Boutquin.Numerics": "[2.0.0, 2.0.0]",
           "Microsoft.EntityFrameworkCore.Relational": "[11.0.1, 11.0.1]",
           "Microsoft.Extensions.Logging.Abstractions": "[11.0.1, 11.0.1]"
@@ -646,7 +646,7 @@
       "boutquin.trading.recipes": {
         "type": "Project",
         "dependencies": {
-          "Boutquin.MarketData.Abstractions": "[3.0.0, 3.0.0]",
+          "Boutquin.MarketData.Abstractions": "[3.1.0, 3.1.0]",
           "Boutquin.MarketData.Orchestration": "[3.0.0, 3.0.0]",
           "Boutquin.Trading.Domain": "[1.0.0, )",
           "Microsoft.Extensions.Logging.Abstractions": "[11.0.1, 11.0.1]"
@@ -655,8 +655,8 @@
       "Boutquin.Domain": {
         "type": "CentralTransitive",
         "requested": "[1.0.1, 1.0.1]",
-        "resolved": "1.0.1",
-        "contentHash": "tT7PhmUGA3ziZCFX/6TafzJANtg1gP6V/HV+Dt6M6s1+8+NKYQHbIXQgbg8mpnXJCaIr7X+yy2Pa63SCqrb2Yw=="
+        "resolved": "1.1.0",
+        "contentHash": "pEPPEFAKXV75+wob8yhIDV3uNyCUdK83qe5TbKxq+ki0h4A3gugNyC3Q6shKiyY+QfTxebtPwNfgJmyUZVUaqA=="
       },
       "Boutquin.MarketData.Orchestration": {
         "type": "CentralTransitive",
